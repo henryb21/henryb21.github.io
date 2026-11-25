@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Case study: how Henry Ball evaluated his first portfolio site against Nielsen's heuristics and rebuilt it.">
+    <title>Redesigning This Portfolio | Henry Ball</title>
+    <link rel="icon" href="../images/henry-ball.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Source+Sans+3:wght@400;600;700;800&display=swap">
+    <link rel="stylesheet" href="../css/global.css">
+    <link rel="stylesheet" href="../css/header.css">
+    <link rel="stylesheet" href="../css/main.css">
+    <link rel="stylesheet" href="../css/footer.css">
+    <script src="../js/main.js" defer></script>
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <header class="site-header">
+        <nav aria-label="Main">
+            <a class="logo-link" href="index.html">
+                <img id="logo" src="../images/henry-ball.svg" alt="Henry Ball, home">
+            </a>
+            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links">
+                <span class="bars" aria-hidden="true"></span> Menu
+            </button>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="about.html">About</a></li>
+                <li><a href="projects.html" aria-current="page">Projects</a></li>
+                <li><a href="writing.html">Writing</a></li>
+                <li><a href="ethics.html">Ethics</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li class="nav-cta"><a href="resume.html">Resume</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main">
+        <div class="container">
+            <nav class="breadcrumb" aria-label="Breadcrumb">
+                <ol><li><a href="projects.html">Projects</a></li><li aria-current="page">Redesigning this portfolio</li></ol>
+            </nav>
+
+            <header class="case-hero">
+                <span class="eyebrow">Web design &middot; Personal project</span>
+                <h1>Redesigning this portfolio</h1>
+                <p class="lead">My first website looked fine on my laptop, but it didn't tell visitors who I was or what I could do,
+                    and parts of it were hard to read or broke entirely on phones. I evaluated it the way I'd evaluate any
+                    product, then rebuilt it.</p>
+                <dl class="facts">
+                    <div><dt>My role</dt><dd>Designer &amp; developer</dd></div>
+                    <div><dt>Users</dt><dd>Recruiters, professors, classmates</dd></div>
+                    <div><dt>Timeline</dt><dd>Fall 2026</dd></div>
+                    <div><dt>Built with</dt><dd>HTML, CSS, JavaScript</dd></div>
+                </dl>
+            </header>
+
+            <div class="case-layout">
+                <aside class="toc" aria-label="On this page">
+                    <h2>On this page</h2>
+                    <ol>
+                        <li><a href="#problem">The problem</a></li>
+                        <li><a href="#tools">Tools</a></li>
+                        <li><a href="#evaluation">Heuristic evaluation</a></li>
+                        <li><a href="#ia">Restructuring</a></li>
+                        <li><a href="#accessibility">Accessibility</a></li>
+                        <li><a href="#testing">User testing</a></li>
+                        <li><a href="#outcome">Outcome</a></li>
+                    </ol>
+                </aside>
+
+                <article>
+                    <section class="case-section" id="problem" aria-labelledby="h-problem">
+                        <h2 id="h-problem">The problem</h2>
+                        <p>Recruiters are often said to spend only a few seconds on a first look at an applicant. My original site had
+                            four pages: Home, Ethics, Resume, and Contact. The home page had a two-sentence bio followed by a
+                            full-length PDF essay. There was nothing about my skills and no projects, so the main question a
+                            visitor has, <em>"What can this person do?"</em>, went unanswered.</p>
+                        <div class="callout">
+                            <p><strong>How could I</strong> help a busy recruiter understand who I am, what I can do, and how to
+                                reach me in under a minute, on any device?</p>
+                        </div>
+                    </section>
+
+                    <section class="case-section" id="tools" aria-labelledby="h-tools">
+                        <h2 id="h-tools">Tools</h2>
+                        <ul class="chips">
+                            <li>HTML5</li><li>CSS3 (Flexbox &amp; Grid)</li><li>JavaScript</li><li>Chrome DevTools</li>
+                            <li>Lighthouse</li><li>WebAIM Contrast Checker</li><li>FFmpeg</li>
+                        </ul>
+                    </section>
+
+                    <section class="case-section" id="evaluation" aria-labelledby="h-eval">
+                        <h2 id="h-eval">Discovery: a heuristic evaluation of version 1</h2>
+                        <p>I started by reviewing my own site against Jakob Nielsen's 10 usability heuristics, writing down every
+                            problem I found and how I'd fix it.</p>
+                        <div class="table-wrap">
+                            <table>
+                                <caption>Issues found in version 1, and the fix in version 2</caption>
+                                <thead><tr><th scope="col">Heuristic</th><th scope="col">Problem in v1</th><th scope="col">Fix in v2</th></tr></thead>
+                                <tbody>
+                                    <tr><th scope="row">Visibility of system status</th>
+                                        <td>Nothing in the menu showed which page you were on.</td>
+                                        <td>The current page is highlighted in the menu, and project pages have breadcrumbs.</td></tr>
+                                    <tr><th scope="row">Match with the real world</th>
+                                        <td>The home page's headline was "Selected Writing", a section name that didn't explain who I am.</td>
+                                        <td>The home page now opens with a plain-language introduction and clear next steps.</td></tr>
+                                    <tr><th scope="row">User control &amp; freedom</th>
+                                        <td>Case studies didn't exist, so there was no way to move between projects.</td>
+                                        <td>Each case study has a "back to all projects" link and a next-project link; the mobile menu closes with Esc.</td></tr>
+                                    <tr><th scope="row">Consistency &amp; standards</th>
+                                        <td>Invalid markup: <code>&lt;embed&gt;</code> tags were closed with <code>&lt;/iframe&gt;</code>, and pages were missing <code>&lt;/html&gt;</code>.</td>
+                                        <td>Valid, semantic HTML with landmarks (<code>header</code>, <code>nav</code>, <code>main</code>, <code>footer</code>) on every page.</td></tr>
+                                    <tr><th scope="row">Error prevention</th>
+                                        <td>A 136&nbsp;MB video loaded on the home page, which is slow on mobile data and too big for many hosts.</td>
+                                        <td>The video was re-encoded with FFmpeg to about 8&nbsp;MB and moved to its own Writing page.</td></tr>
+                                    <tr><th scope="row">Recognition over recall</th>
+                                        <td>Contact details were plain text that had to be copied by hand.</td>
+                                        <td>Email, phone, and LinkedIn are one-tap links, and they're repeated in every footer.</td></tr>
+                                    <tr><th scope="row">Flexibility &amp; efficiency</th>
+                                        <td>Keyboard users had to tab through the whole menu on every page, and long pages had no way to jump ahead.</td>
+                                        <td>A "skip to content" link, visible keyboard focus, and an on-page table of contents for case studies.</td></tr>
+                                    <tr><th scope="row">Aesthetic &amp; minimalist design</th>
+                                        <td>Full PDFs embedded on the home page overwhelmed the important content.</td>
+                                        <td>The home page shows short summaries that link to full pages.</td></tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </section>
+
+                    <section class="case-section" id="ia" aria-labelledby="h-ia">
+                        <h2 id="h-ia">Restructuring the site</h2>
+                        <p>Next I reorganized the site around the questions a visitor actually asks, in the order they ask them.</p>
+                        <div class="compare">
+                            <figure>
+                                <div class="card"><h3>Before</h3>
+                                    <ul><li>Home (bio + essay + video)</li><li>Ethics</li><li>Resume</li><li>Contact</li></ul></div>
+                                <figcaption>Version 1: no skills, no projects.</figcaption>
+                            </figure>
+                            <figure>
+                                <div class="card"><h3>After</h3>
+                                    <ul><li>Home: who I am, featured work</li><li>About: story, skills, experience</li>
+                                        <li>Projects &rarr; case studies</li><li>Writing</li><li>Ethics</li><li>Resume</li><li>Contact</li></ul></div>
+                                <figcaption>Version 2: "who, what, how to reach me" within one click.</figcaption>
+                            </figure>
+                        </div>
+                    </section>
+
+                    <section class="case-section" id="accessibility" aria-labelledby="h-a11y">
+                        <h2 id="h-a11y">Accessibility and responsive design</h2>
+                        <p>The original menu used white text on my brand green. That combination has a contrast ratio of about
+                            1.9:1, while the WCAG guideline for normal text is at least 4.5:1. I kept the green as an accent colour
+                            and introduced a darker green for text and buttons that reaches about 6.5:1.</p>
+                        <p>I also replaced fixed pixel layouts with flexible CSS Grid, added a collapsible menu for phones, switched the
+                            logo to a crisp SVG, raised the body text size for readability, and respected the
+                            <code>prefers-reduced-motion</code> setting.</p>
+                    </section>
+
+                    <section class="case-section" id="testing" aria-labelledby="h-test">
+                        <h2 id="h-test">User testing</h2>
+                        <p>I asked two people, my roommate and a friend, to complete three short tasks on the new site while
+                            thinking aloud, and I timed each one:</p>
+                        <ol>
+                            <li>Find out what tools I used on my UX course project.</li>
+                            <li>Download my resume.</li>
+                            <li>Find my email address on a phone.</li>
+                        </ol>
+                        <div class="table-wrap">
+                            <table>
+                                <caption>Time to complete each task</caption>
+                                <thead>
+                                <tr><th scope="col">Task</th><th scope="col">Roommate</th><th scope="col">Friend</th></tr>
+                                </thead>
+                                <tbody>
+                                <tr><th scope="row">Find the UX project's tools</th><td>12 s</td><td>11 s</td></tr>
+                                <tr><th scope="row">Download the resume</th><td>8 s</td><td>8.5 s</td></tr>
+                                <tr><th scope="row">Find my email on a phone</th><td>3 s</td><td>3 s</td></tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <p>Both testers completed every task in 12 seconds or less. On the phone, both found my contact
+                            information in 3 seconds using the menu button. Finding the project tools took the longest, since it
+                            means opening a project and scrolling to its Tools section.</p>
+                    </section>
+
+                    <section class="case-section" id="outcome" aria-labelledby="h-outcome">
+                        <h2 id="h-outcome">Outcome &amp; what I learned</h2>
+                        <ul>
+                            <li>Visitors can now see who I am, what I can do, and how to reach me from the home page.</li>
+                            <li>Every page works on phones, tablets, and desktops, and can be used with only a keyboard.</li>
+                            <li>The home page loads a fraction of the data it used to.</li>
+                        </ul>
+                        <p>The biggest lesson I took from fixing up my portfolio is that "looks fine to me" isn't evidence or a bar for shipping
+                            a user-oriented application. Using a structured checklist like Nielsen's
+                            heuristics turned up problems I have scrolled past dozens of times.</p>
+                    </section>
+
+                    <nav class="pager" aria-label="More projects">
+                        <a href="project-ux-course.html">&larr; <span>Previous project</span>UX Design course project</a>
+                        <a href="projects.html" style="text-align:right;"><span>Back to</span>All projects</a>
+                    </nav>
+                </article>
+            </div>
+        </div>
+    </main>
+
+    <footer id="footer">
+        <div class="footer-inner">
+            <ul class="footer-links">
+                <li><a href="mailto:henryb04@outlook.com">henryb04@outlook.com</a></li>
+                <li><a href="https://www.linkedin.com/in/henry-ball-652077434/">LinkedIn</a></li>
+                <li><a href="resume.html">Resume</a></li>
+            </ul>
+            <p class="copyright">&copy; 2026 HENRY BALL</p>
+        </div>
+    </footer>
+</body>
+</html>

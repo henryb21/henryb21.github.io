@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Case study: Intuit Notes, a UX Design course project by Henry Ball and Michael Oswald that teaches music theory through play.">
+    <title>Intuit Notes | Henry Ball</title>
+    <link rel="icon" href="../images/henry-ball.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Source+Sans+3:wght@400;600;700;800&display=swap">
+    <link rel="stylesheet" href="../css/global.css">
+    <link rel="stylesheet" href="../css/header.css">
+    <link rel="stylesheet" href="../css/main.css">
+    <link rel="stylesheet" href="../css/footer.css">
+    <script src="../js/main.js" defer></script>
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <header class="site-header">
+        <nav aria-label="Main">
+            <a class="logo-link" href="index.html">
+                <img id="logo" src="../images/henry-ball.svg" alt="Henry Ball, home">
+            </a>
+            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links">
+                <span class="bars" aria-hidden="true"></span> Menu
+            </button>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="about.html">About</a></li>
+                <li><a href="projects.html" aria-current="page">Projects</a></li>
+                <li><a href="writing.html">Writing</a></li>
+                <li><a href="ethics.html">Ethics</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li class="nav-cta"><a href="resume.html">Resume</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main">
+        <div class="container">
+            <nav class="breadcrumb" aria-label="Breadcrumb">
+                <ol><li><a href="projects.html">Projects</a></li><li aria-current="page">Intuit Notes</li></ol>
+            </nav>
+
+            <header class="case-hero">
+                <span class="eyebrow">UX Design course project</span>
+                <h1>Intuit Notes: learning music theory through play</h1>
+                <p class="lead">Music theory is usually taught through dry, graded drills that push learners away. Michael Oswald and I
+                    designed Intuit Notes, an app where students choose the topics they want to explore and then <em>play</em> with
+                    them in an interactive visual model, discovering how chords relate instead of memorizing rules.</p>
+                <dl class="facts">
+                    <div><dt>My role</dt><dd>UX researcher &amp; designer</dd></div>
+                    <div><dt>Team</dt><dd>Henry Ball &amp; Michael Oswald</dd></div>
+                    <div><dt>Timeline</dt><dd>Fall 2026</dd></div>
+                    <div><dt>Course</dt><dd>CSCI 443 User Interface Design</dd></div>
+                </dl>
+            </header>
+
+            <div class="case-layout">
+                <aside class="toc" aria-label="On this page">
+                    <h2>On this page</h2>
+                    <ol>
+                        <li><a href="#problem">The problem</a></li>
+                        <li><a href="#tools">Tools</a></li>
+                        <li><a href="#process">Discovery process</a></li>
+                        <li><a href="#laws">UX laws</a></li>
+                        <li><a href="#heuristics">Heuristics applied</a></li>
+                        <li><a href="#outcome">Outcome</a></li>
+                    </ol>
+                </aside>
+
+                <article>
+                    <section class="case-section" id="problem" aria-labelledby="h-problem">
+                        <h2 id="h-problem">The problem</h2>
+                        <p>Teaching music theory is hard for a few reasons. Creative thinkers often struggle with the strictly technical
+                            way it's usually taught. Technically minded learners may grasp the rules but not know where to go next.
+                            And a steady barrage of graded drills can drive students away from music entirely.</p>
+                        <p>Educational research points to an answer: play. When learners can explore a concept without fear of being
+                            graded, they build a deeper, more curious relationship with it. There are already many interesting visual
+                            representations of how notes and chords relate, but most students never see them. With some creativity,
+                            they could become interactive experiences.</p>
+                        <div class="callout">
+                            <p><strong>How might we</strong> give students an inviting place to play with music, so their own curiosity,
+                                not a grade, pulls them deeper into theory?</p>
+                        </div>
+                    </section>
+
+                    <section class="case-section" id="tools" aria-labelledby="h-tools">
+                        <h2 id="h-tools">Tools</h2>
+                        <ul class="chips">
+                            <li>User interviews</li><li>Empathy maps</li><li>Persona</li><li>Business model canvas</li>
+                            <li>Mind mapping (paper &amp; markers)</li><li>Low-fidelity sketches</li><li>Adobe XD</li>
+                        </ul>
+                    </section>
+
+                    <section class="case-section" id="process" aria-labelledby="h-process">
+                        <h2 id="h-process">Discovery process</h2>
+                        <p>Here's how we worked from understanding learners to a prototype.</p>
+                        <ol class="timeline">
+                            <li>
+                                <span class="step-label">Step 1 &middot; Empathize</span>
+                                <h3>User interviews</h3>
+                                <p>We interviewed five people: four college music students (one in introductory theory and three in
+                                    upper-level courses) and one self-taught hobbyist. They ranged in age from 19 to 31, which gave us
+                                    both students in formal coursework and older learners with different motivations. We asked ten
+                                    questions about how they learn theory, the apps they'd tried, what helped and what didn't, their biggest
+                                    hurdles, and whether they'd seen visuals like the ones we planned to use.</p>
+                                <p>On a scale from fun to painful, participants rated learning theory anywhere from 4 to 9, with an
+                                    <strong>average of about 6</strong>: more struggle than joy. Our key findings:</p>
+                                <ul>
+                                    <li><strong>Drills discourage.</strong> Participants found ear-training apps repetitive, were
+                                        discouraged by retaking tests, and preferred bite-sized lessons that didn't feel like homework.</li>
+                                    <li><strong>People want theory tied to real music.</strong> Participants asked to apply concepts to
+                                        songs they know. One suggested studying the Beach Boys, not only Beethoven.</li>
+                                    <li><strong>One size doesn't fit all.</strong> Newer students valued easy navigation and visual help
+                                        with basics like clefs; experienced learners felt existing apps lacked depth and interactivity.</li>
+                                    <li><strong>Learning is social.</strong> Encouraging moments came from people: a lighthearted moment with
+                                        a professor, studying with peers, a supportive parent.</li>
+                                    <li><strong>The visuals are familiar.</strong> Every participant had seen at least one of the tonal
+                                        visualizations we showed them, so the app can build on them.</li>
+                                </ul>
+                                <p>The interviews confirmed our hunch that drills are a major obstacle, but the strongest motivator they
+                                    revealed was something we hadn't focused on: personal connections to real music.</p>
+                            </li>
+                            <li>
+                                <span class="step-label">Step 2 &middot; Define</span>
+                                <h3>Empathy maps, persona &amp; business model</h3>
+                                <p>We built an empathy map for each participant, then combined all five into a single persona,
+                                    <strong>Steven</strong>, a sophomore in Music Theory 2. His story reflects the common threads in our
+                                    interviews: theory that feels like drills instead of discovery, difficulty retaining harder concepts,
+                                    and a desire to understand how the music he loves actually works.</p>
+                                <div class="compare">
+                                    <figure>
+                                        <img src="../images/empathy%20map%20template%20jaylyn.png" alt="Empathy map for one interview participant, a Theory 3 student">
+                                        <figcaption>One of the five empathy maps.</figcaption>
+                                    </figure>
+                                    <figure>
+                                        <img src="../images/steven%20persona.png" alt="Persona of Steven, a sophomore music theory student">
+                                        <figcaption>Steven, the persona built from all five interviews.</figcaption>
+                                    </figure>
+                                </div>
+                                <p>For the business model canvas, we researched how existing apps charge, starting with the ones our
+                                    participants had used. Musictheory.net's lessons are free and its Tenuto app costs a one-time $4.99,
+                                    Musicca is free, ToneSavvy charges teachers $19 to $99 a month, and Yousician charges $19.99 a month.
+                                    The pattern was clear: affordable apps offer the same repetitive drills participants found discouraging,
+                                    while polished, interactive apps are expensive and focus on playing an instrument rather than
+                                    understanding theory. That led us to a <strong>freemium model</strong>: free core exploration tools,
+                                    a low-cost premium tier that unlocks advanced topics and a song library, and education licenses for schools.</p>
+                            </li>
+                            <li>
+                                <span class="step-label">Step 3 &middot; Ideate</span>
+                                <h3>Mind mapping</h3>
+                                <p>We generated ideas with a hand-drawn mind map: paper turned sideways, multicolored markers, and the app
+                                    in the center. Each color stood for a development area: designing for our users, music-learning pain
+                                    points, connections to real-world music that encourage discovery, and an app that grows with each user.
+                                    As ideas piled up, we connected them across branches; for example, real-world music connections tied
+                                    naturally into growing with the user. The map also surfaced ideas we hadn't considered and helped us
+                                    "cut the fat" down to the features that make the app worth a learner's time.</p>
+                                <figure>
+                                    <img style="object-fit:contain;background:#fff;border:1px solid var(--line);border-radius:var(--radius);" src="../images/mindmap.png" alt="Hand-drawn, color-coded mind map of ideas for the music theory app">
+                                </figure>
+                            </li>
+                            <li>
+                                <span class="step-label">Step 4 &middot; Prototype</span>
+                                <h3>From paper sketches to Adobe XD</h3>
+                                <p>We started with low-fidelity sketches of three screens, following the learner's path through the app:</p>
+                                <ol>
+                                    <li><strong>Login:</strong> name, password, and a class code that links the student to their class.</li>
+                                    <li><strong>Topic selection:</strong> the student picks a visual model and the topics to explore.
+                                        A search box narrows the long list of theory topics, with the basics listed first. Topics that
+                                        can't be shown clearly alongside the current selections are grayed out and moved to the bottom,
+                                        keeping their order so students can see what was eliminated and why. Selected topics appear on the
+                                        right.</li>
+                                    <li><strong>Explore:</strong> only the chosen model and the controls needed to navigate it. Selected
+                                        topics sit along the top so they can be toggled on and off, and buttons move to chords that can
+                                        come before or after the current one, with ghosted previews at the edges of the screen.</li>
+                                </ol>
+                                <div class="callout">
+                                    <p><strong>What sketching caught:</strong> our first sketches left out the action buttons ("Log in" and
+                                        "Start") entirely. Catching a gap that basic on paper, before building anything, is exactly why the
+                                        prototyping stage exists.</p>
+                                </div>
+                                <p>We then rebuilt the screens in Adobe XD with a purple-and-white palette and rounded controls. The
+                                    Explore screen was the most interesting to translate. Its "Harmonic" interface lets learners drag
+                                    individual notes to discover related chords.</p>
+                                <div class="screens">
+                                    <figure>
+                                        <img src="../images/intuit2.png" alt="Login screen with username, password, and optional class code fields">
+                                        <figcaption>Login</figcaption>
+                                    </figure>
+                                    <figure>
+                                        <img src="../images/intuit4.png" alt="Explore screen with the Harmonic mode selected and no topics chosen yet">
+                                        <figcaption>Explore</figcaption>
+                                    </figure>
+                                    <figure>
+                                        <img src="../images/intuit1.png" alt="Explore screen with five topics selected and incompatible topics grayed out">
+                                        <figcaption>Topics selected</figcaption>
+                                    </figure>
+                                    <figure>
+                                        <img src="../images/intuit3.png" alt="Harmonic screen showing C major with notes that can be dragged to related chords">
+                                        <figcaption>Harmonic</figcaption>
+                                    </figure>
+                                </div>
+                            </li>
+                            <li>
+                                <span class="step-label">Step 5 &middot; Next steps</span>
+                                <h3>Where we'd take it next</h3>
+                                <ul>
+                                    <li>Run usability tests on the XD prototype with real students.</li>
+                                    <li>Finish the parts that are still conceptual, especially the Harmonic chord navigation and clear
+                                        error messages for unsupported chord transitions.</li>
+                                    <li>Broaden our research to high school theory students and adult learners over 40, who weren't in
+                                        our interview pool.</li>
+                                </ul>
+                            </li>
+                        </ol>
+                    </section>
+
+                    <section class="case-section" id="laws" aria-labelledby="h-laws">
+                        <h2 id="h-laws">UX laws behind the design</h2>
+                        <div class="grid-3">
+                            <div class="card">
+                                <h3>Miller's Law</h3>
+                                <p>Concepts are grouped into selectable topics, so learners focus on a few areas at a time instead of
+                                    everything at once.</p>
+                            </div>
+                            <div class="card">
+                                <h3>Hick's Law</h3>
+                                <p>Options appear progressively: pick a model and topics first, then see only the relevant musical
+                                    relationships.</p>
+                            </div>
+                            <div class="card">
+                                <h3>Cognitive load</h3>
+                                <p>Consistent layouts and recognizable controls keep attention on the music, not on figuring out the
+                                    software.</p>
+                            </div>
+                        </div>
+                    </section>
+
+                    <section class="case-section" id="heuristics" aria-labelledby="h-heur">
+                        <h2 id="h-heur">How we applied the usability heuristics</h2>
+                        <div class="table-wrap">
+                            <table>
+                                <caption>Nielsen's 10 heuristics in the final prototype</caption>
+                                <thead><tr><th scope="col">Heuristic</th><th scope="col">How the design applies it</th></tr></thead>
+                                <tbody>
+                                    <tr><th scope="row">1. Visibility of system status</th><td>Selected topics and active modes are
+                                        highlighted in purple, unavailable options are gray, and the Harmonic interface prominently shows
+                                        the current chord.</td></tr>
+                                    <tr><th scope="row">2. Match between system and the real world</th><td>Familiar musical terms throughout.
+                                        Dragging notes to find related chords mirrors the real musical idea of voice leading.</td></tr>
+                                    <tr><th scope="row">3. User control and freedom</th><td>Learners pick and toggle their own topics and move
+                                        forward or backward between related chords, with no forced learning sequence.</td></tr>
+                                    <tr><th scope="row">4. Consistency and standards</th><td>Shared typography, spacing, colors, and button
+                                        styles; the Explore screens keep the same layout in every selection state.</td></tr>
+                                    <tr><th scope="row">5. Error prevention</th><td>Incompatible topics are disabled, and keeping available
+                                        and selected topics separate prevents duplicate selections.</td></tr>
+                                    <tr><th scope="row">6. Recognition rather than recall</th><td>Selected topics stay visible the whole time,
+                                        and chord relationships are drawn on screen rather than recalled from memory.</td></tr>
+                                    <tr><th scope="row">7. Flexibility and efficiency of use</th><td>Beginners explore visually, while
+                                        experienced users move quickly by manipulating notes and customizing which concepts are shown.</td></tr>
+                                    <tr><th scope="row">8. Aesthetic and minimalist design</th><td>A restrained purple-and-white palette,
+                                        rounded controls, and generous whitespace keep focus on the current concept.</td></tr>
+                                    <tr><th scope="row">9. Help users recognize, diagnose, and recover from errors</th><td>Disabled controls
+                                        signal unavailable actions. Full error messages for invalid inputs are planned for the finished app.</td></tr>
+                                    <tr><th scope="row">10. Help and documentation</th><td>Short in-context instructions explain how to drag
+                                        notes in the Harmonic interface, without crowding the screen.</td></tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </section>
+
+                    <section class="case-section" id="outcome" aria-labelledby="h-outcome">
+                        <h2 id="h-outcome">Outcome &amp; what I learned</h2>
+                        <p>Intuit Notes is a prototype for a music theory app built around exploration instead of evaluation. By grouping
+                            information, limiting unnecessary choices, and using interactive visuals, it lowers the mental effort of
+                            learning theory and supports both beginners and experienced musicians. Some interactions and error
+                            handling are still conceptual, but the design gives a strong foundation to build on.</p>
+                        <p>A few lessons stood out. Talking to users reshaped our priorities: we expected drills to be the whole
+                            story, but real-world music turned out to be just as important. Low-fidelity prototyping also paid off:
+                            Forgetting something as basic as a "Start" button on paper cost us nothing to fix. This was also the first
+                            time either of us had made a mind map, and it turned out to be one of the most useful tools in the process.</p>
+                    </section>
+
+                    <nav class="pager" aria-label="More projects">
+                        <a href="projects.html"><span>Back to</span>All projects</a>
+                        <a href="project-portfolio.html" style="text-align:right;"><span>Next project</span>Redesigning this portfolio &rarr;</a>
+                    </nav>
+                </article>
+            </div>
+        </div>
+    </main>
+
+    <footer id="footer">
+        <div class="footer-inner">
+            <ul class="footer-links">
+                <li><a href="mailto:henryb04@outlook.com">henryb04@outlook.com</a></li>
+                <li><a href="https://www.linkedin.com/in/henry-ball-652077434/">LinkedIn</a></li>
+                <li><a href="resume.html">Resume</a></li>
+            </ul>
+            <p class="copyright">&copy; 2026 HENRY BALL</p>
+        </div>
+    </footer>
+</body>
+</html>
